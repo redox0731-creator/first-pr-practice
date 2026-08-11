@@ -1,6 +1,6 @@
 # First PR Practice
 
-This repositroy is a small sandbox project for practicing my frist pull request on GitHub.
+This repository is a small sandbox project for practicing my first pull request on GitHub.
 
 ## What's here
 
